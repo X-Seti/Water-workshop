@@ -9,3 +9,6 @@ dist/
 /_internal/
 /*.exe
 .venv/
+/*_dist/
+/Water_Workshop
+/Water_Workshop.app/
